@@ -1,0 +1,19 @@
+{
+  "Games": [
+    {
+      "name": "Arrow Escape Maze Puzzle",
+      "logo": "https://play-lh.googleusercontent.com/1ew3NNK4-sFoj-nmfWIbRDkkCtdfc2cXwjzjKyZ9-Lm5T_xqWyKLcBu2yXDkDfDmymTFyZ-5DIIQ3CcGXUbXJQ=w480-h960-rw",
+      "url": "com.arrowescape.logicmaster"
+    },
+    {
+      "name": "Arrow Go - Tap Arrow Out",
+      "logo": "https://play-lh.googleusercontent.com/gc7t5PX8jq_1ZBaHzGO2AD7_B4iwrvDOR_fI5u2lk_3im1661uhdrfW2PsZQgCO1xsqCU4ZLmkmvCsrsmK3Sfg=w480-h960-rw",
+      "url": "com.coderider.arrow.puzzle"
+    },
+    {
+      "name": "Diamond Art - Gem Sort",
+      "logo": "https://play-lh.googleusercontent.com/qYm9jqWLQiX9YeRcBT64pvIwkbDH9VAdGifMYXXPfXgvSb02u0MJlvGBvGiSxUejprKDWP7hb_iihJNWednicA=w480-h960-rw",
+      "url": "com.gemsort.artpuzzle"
+    }
+  ]
+}
